@@ -1,0 +1,6 @@
+@MovieStudio.Api_HostAddress = http://localhost:5228
+
+GET {{MovieStudio.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

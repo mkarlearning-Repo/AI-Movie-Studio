@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MovieStudio.Api/MovieStudio.Api.csproj" />
+  <Project Path="MovieStudio.Application/MovieStudio.Application.csproj" />
+  <Project Path="MovieStudio.Domain/MovieStudio.Domain.csproj" />
+  <Project Path="MovieStudio.Infrastructure/MovieStudio.Infrastructure.csproj" />
+</Solution>
